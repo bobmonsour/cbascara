@@ -1,7 +1,6 @@
-module.exports = {
+export default {
   env: process.env.ELEVENTY_ENV,
-  dev_url: "http://localhost:8080",
-  prod_url: "https://www.cbascaraspeechtherapy.com",
+  url: "https://www.cbascaraspeechtherapy.com",
   mainNavLinks: [
     { url: "/", text: "Home", class: "push-right" },
     { url: "/services/", text: "Services" },

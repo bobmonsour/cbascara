@@ -7,11 +7,11 @@
   "scripts": {
     "watch:sass": "sass --watch src/sass/main-dev.scss:_site/css/main.css",
     "watch:eleventy": "eleventy --serve",
-    "build:sass": "sass --no-source-map src/sass/main-prod.scss:_site/css/main.css",
+    "build:sass": "sass --no-source-map --style=compressed src/sass/main-prod.scss:_site/css/main.css",
+    "build:postcss": "postcss _site/css/main.css -o _site/css/main.css",
     "build:eleventy": "eleventy",
-    "postbuild": "postcss _site/css/main.css -o _site/css/main.css",
     "start": "cross-env ELEVENTY_ENV=dev npm-run-all --parallel watch:*",
-    "build": "cross-env ELEVENTY_ENV=prod npm-run-all build:sass build:eleventy",
+    "build": "cross-env ELEVENTY_ENV=prod npm-run-all build:sass build:postcss build:eleventy",
     "clean": "rimraf ./_site"
   },
   "keywords": [],

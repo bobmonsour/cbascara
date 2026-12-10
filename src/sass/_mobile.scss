@@ -55,6 +55,14 @@ main {
 
 // Panel styles
 
+// Fill the column and keep the aspect ratio from the width/height attributes,
+// so space is reserved before the image loads (the reset's `width: auto`
+// collapses unloaded images and causes a large layout shift).
+.panel__image img {
+  width: 100%;
+  height: auto;
+}
+
 .panel__title {
   font-family: var(--panel-title-font);
   font-size: var(--panel-title-size);

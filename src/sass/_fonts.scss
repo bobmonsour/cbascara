@@ -1,0 +1,10 @@
+// Self-hosted Dancing Script (weight 500), subset to the logo text
+// "Cynthia Bascara, MS, CCC-SLP" (same subset Google Fonts served via text=).
+// Self-hosting removes two render-blocking third-party connections.
+@font-face {
+  font-family: "Dancing Script";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/dancing-script-500-logo.woff2") format("woff2");
+}

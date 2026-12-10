@@ -7,8 +7,8 @@ image: services.jpg
 
 <div class="container">
   <div class="panel" id="services">
-    <div class="panel__image show-mobile">
-      <img src="/img/services.jpg" alt="A happy student holding a pencil" />
+    <div class="panel__image panel__image--right">
+      <img src="/img/services.jpg" alt="A happy student holding a pencil" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 540px, (min-width: 700px) 46vw, 100vw">
     </div>
     <div class="panel__info">
       <h3 class="panel__title">Services</h3>
@@ -25,12 +25,9 @@ image: services.jpg
 
       <p class="panel__text">Payment in the form of a check, credit card, or bank transfer is accepted.<p>
     </div>
-    <div class="panel__image show-desktop">
-      <img src="/img/services.jpg" alt="A happy student holding a pencil">
-    </div>
   </div>
   <div class="nav-below-panel">
     <a href="/" class="nav-below-panel left">Home</a>
-    <a href="/typicalsession" class="nav-below-panel right">A Typical Session</a>
+    <a href="/typicalsession/" class="nav-below-panel right">A Typical Session</a>
   </div>
 </div>

@@ -42,6 +42,12 @@
     }
   }
 
+  // One image per panel: first in the source (above the text on mobile),
+  // moved to the right-hand column on wider screens.
+  .panel__image--right {
+    order: 2;
+  }
+
   .show-desktop {
     display: block;
   }

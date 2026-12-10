@@ -33,7 +33,7 @@
 
   // Brand styles
 
-  --brand-color: #be5409;
+  --brand-color: #b75109; // was #be5409; darkened for WCAG AA contrast
   // --brand-color: var(--orange-7);
   --brand-title-font: "Dancing Script", cursive;
   --brand-subtitle-weight: var(--font-weight-6);
@@ -59,11 +59,11 @@
   // Selected to match element of related image
   // Linked to id of each panel
 
-  --challenges-bg-color: #be5409;
+  --challenges-bg-color: #b75109;
   --services-bg-color: #3d4e83;
-  --typicalsession-bg-color: #6b8176;
+  --typicalsession-bg-color: #60736a;
   --whereiwork-bg-color: #37422c;
-  --aboutme-bg-color: #af6052;
+  --aboutme-bg-color: #a65a4d;
   --schoolsiworkedwith-bg-color: #88725b;
 
   --arrangeconsultation-bg-color: var(--brand-color);

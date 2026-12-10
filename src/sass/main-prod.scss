@@ -1,6 +1,7 @@
 // Main Sass file
 // Includes all other scss files via @import
 // Imported files must have filenames that start with an underscore (excluded on the @import command)
+@import "fonts";
 @import "reset";
 @import "variables";
 @import "navigation";

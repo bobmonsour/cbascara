@@ -8,6 +8,6 @@
   </main>
   {% include 'footer.njk' %}
   {% formSuccessConfetti page.fileSlug %}
-  <script src="/js/main.js"></script>
+  <script>{% inlineFile "js/main.js" %}</script>
 </body>
 </html>

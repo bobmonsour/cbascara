@@ -8,7 +8,7 @@ image: aboutme.jpg
 <div class="container">
   <div class="panel" id="aboutme">
     <div class="panel__image">
-      <img src="/img/aboutme.jpg" alt="Cynthia having fun with a student">
+      <img src="/img/aboutme.jpg" alt="Cynthia having fun with a student" eleventy:widths="300,480" loading="eager" fetchpriority="high" sizes="(min-width: 1200px) 540px, (min-width: 700px) 46vw, 100vw">
     </div>
     <div class="panel__info">
       <h3 class="panel__title">About Me</h3>
@@ -27,8 +27,8 @@ image: aboutme.jpg
     </div>
   </div>
   <div class="nav-below-panel">
-    <a href="/whereiwork" class="nav-below-panel left">Where Cynthia Works</a>
-    <a href="/arrangeaconsultation" class="nav-below-panel right">Arrange a Consultation</a>
+    <a href="/whereiwork/" class="nav-below-panel left">Where Cynthia Works</a>
+    <a href="/arrangeaconsultation/" class="nav-below-panel right">Arrange a Consultation</a>
   </div>
 
 </div>
